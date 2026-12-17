@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "producer": "Original Main canonical source keys, with independently derived Texo partition and WebKit identifiers",
+  "sources": {
+    "desktop/main/web-profiles.mjs": "79c00fe7a254acd99e6c73b01e39bac5e136e94b78237f52a669961e8fd911e0",
+    "desktop/main/webkit-native.mjs": "19cb382a60b7643c5c577c39b847620c81ddbe3245b0989b536420d12573244c",
+    "desktop/main/browser-operation-ledger.mjs": "356cb37da6327391cac8fbbb0470e79f5f0975dea77bc3a47f45c946a3275318"
+  },
+  "vectors": [
+    {
+      "root": "/var/tmp/texo-store-identity-vectors/profile-vector-sample/身份-😀-quote\"-backslash\\-line ",
+      "authority": {
+        "account": "+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/s=",
+        "resource": "//////////////////////////////////////////8="
+      },
+      "profile": "C3019F35-0711-4E20-9F52-F4EBC8724E10",
+      "authorityJSON": "{\"account\":\"+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/s=\",\"resource\":\"//////////////////////////////////////////8=\"}",
+      "webkit": {
+        "identifier": "e2729543-7e34-5131-b05b-490741021eb0",
+        "sourceKey": "{\"accountAuthority\":{\"account\":\"+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/s=\",\"resource\":\"//////////////////////////////////////////8=\"},\"profile\":\"c3019f35-0711-4e20-9f52-f4ebc8724e10\",\"root\":\"/var/tmp/texo-store-identity-vectors/profile-vector-sample/身份-😀-quote\\\"-backslash\\\\-line \"}"
+      },
+      "chromium": "persist:texo-web-profile-8467b0b087ecc16d58608573aa5851e5da413b36e8ab9c7cf6cea221c55a253f-c3019f35-0711-4e20-9f52-f4ebc8724e10"
+    },
+    {
+      "root": "/var/tmp/texo-store-identity-vectors/profile-vector-sample/身份-😀-quote\"-backslash\\-line ",
+      "authority": {
+        "account": "+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/s=",
+        "resource": "//////////////////////////////////////////8="
+      },
+      "profile": "c3019f35-0711-4e20-9f52-f4ebc8724e10",
+      "authorityJSON": "{\"account\":\"+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/s=\",\"resource\":\"//////////////////////////////////////////8=\"}",
+      "webkit": {
+        "identifier": "e2729543-7e34-5131-b05b-490741021eb0",
+        "sourceKey": "{\"accountAuthority\":{\"account\":\"+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/s=\",\"resource\":\"//////////////////////////////////////////8=\"},\"profile\":\"c3019f35-0711-4e20-9f52-f4ebc8724e10\",\"root\":\"/var/tmp/texo-store-identity-vectors/profile-vector-sample/身份-😀-quote\\\"-backslash\\\\-line \"}"
+      },
+      "chromium": "persist:texo-web-profile-8467b0b087ecc16d58608573aa5851e5da413b36e8ab9c7cf6cea221c55a253f-c3019f35-0711-4e20-9f52-f4ebc8724e10"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "name": "recorded",
+    "text": "main\n◯ code-review  Reading exception_report_query.py iter_window    45s · ↓ 63.4k tokens",
+    "activity": true
+  },
+  {
+    "name": "wrapped",
+    "text": "main\n◯ code-review  Reading exception_report_query.py iter_window\n1m\n15s · ↓ 66.8k tokens",
+    "activity": true
+  },
+  {
+    "name": "new-status",
+    "text": "main\n◯ code-review  Checking pymongo version in requirements.txt    2m 42s · ↓ 63.4k tokens",
+    "activity": true
+  },
+  {
+    "name": "circle",
+    "text": "main\n○ code-review  Reading exception_report_query.py iter_window    45s · ↓ 63.4k tokens",
+    "activity": true
+  },
+  {
+    "name": "hour",
+    "text": "main\n◯ code-review  Reading exception_report_query.py iter_window    1h 2m 3s · ↓ 63.4k tokens",
+    "activity": true
+  },
+  {
+    "name": "plain-main",
+    "text": "main",
+    "activity": false
+  },
+  {
+    "name": "plain-prose",
+    "text": "The main code-review is complete.",
+    "activity": false
+  },
+  {
+    "name": "missing-metric",
+    "text": "main\n◯ code-review  Reading a file",
+    "activity": false
+  },
+  {
+    "name": "no-arrow",
+    "text": "main\n◯ code-review  Reading exception_report_query.py iter_window    45s · 63.4k tokens",
+    "activity": false
+  },
+  {
+    "name": "trailing-prose",
+    "text": "main\n◯ code-review  Reading exception_report_query.py iter_window    45s · ↓ 63.4k tokens\n实际结果：发现一个问题。",
+    "activity": false
+  },
+  {
+    "name": "prefixed-prose",
+    "text": "Here is the terminal output:\nmain\n◯ code-review  Reading exception_report_query.py iter_window    45s · ↓ 63.4k tokens",
+    "activity": false
+  },
+  {
+    "name": "code-fence",
+    "text": "```\nmain\n◯ code-review  Reading exception_report_query.py iter_window    45s · ↓ 63.4k tokens\n```",
+    "activity": false
+  },
+  {
+    "name": "unknown-format",
+    "text": "main\n◯ code-review  Reading exception_report_query.py iter_window    45s · ↓ 63.4k credits",
+    "activity": false
+  },
+  {
+    "name": "invalid-counter",
+    "text": "main\n◯ code-review  Reading exception_report_query.py iter_window    45s · ↓ 63.4.5k tokens",
+    "activity": false
+  },
+  {
+    "name": "unknown-heading",
+    "text": "review\n◯ code-review  Reading exception_report_query.py iter_window    45s · ↓ 63.4k tokens",
+    "activity": false
+  },
+  {
+    "name": "not-time",
+    "text": "main\n◯ code-review  Reading exception_report_query.py iter_window    soon · ↓ 63.4k tokens",
+    "activity": false
+  }
+]

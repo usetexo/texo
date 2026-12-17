@@ -1,0 +1,15 @@
+Old fixture transcript
+────────────────────────────────────────────────────────────────────────────────────────────────────
+←  ☒ 客户端  ☒ 处理  ✔ Submit  →
+
+Review your answers
+
+ ● 选择需要检查的客户端？
+   → Mac
+ ● 验证之后怎么处理？
+   → 保留结果
+
+Ready to submit your answers?
+
+❯ 1. Submit answers
+  2. Cancel

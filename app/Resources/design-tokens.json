@@ -1,0 +1,120 @@
+{
+  "version": 2,
+  "color": {
+    "sidebar": "#181818",
+    "canvas": "#1F1F1F",
+    "surface": "#262626",
+    "surfaceHover": "#2C2C2C",
+    "surfaceSelected": "#323232",
+    "running": "#8AD3FF",
+    "waiting": "#FFC23D",
+    "blocked": "#FF6F91",
+    "passed": "#5ED39A",
+    "paused": "#A3ABB8"
+  },
+  "colorLight": {
+    "sidebar": "#F2F2F2",
+    "canvas": "#FAFAFA",
+    "surface": "#FFFFFF",
+    "surfaceHover": "#EEEEEE",
+    "surfaceSelected": "#E5E5E5",
+    "running": "#0B62A8",
+    "waiting": "#8A5A00",
+    "blocked": "#BE1E4E",
+    "passed": "#0B7040",
+    "paused": "#5C5C5C"
+  },
+  "colorPairs": {
+    "accent": ["#4C9EFF", "#1F5FD6"],
+    "accentSoft": ["#A3CCFF", "#3F63A0"],
+    "accentInk": ["#7DB8FF", "#1A51B8"],
+    "text": ["#E6EAF0", "#222222"],
+    "readingInk": ["#E4E9F1", "#262626"],
+    "mutedText": ["#A3ABB8", "#595959"],
+    "faintText": ["#959DAA", "#5E5E5E"],
+    "source": ["#A5BEDC", "#445A74"],
+    "priorityHigh": ["#FF8B60", "#B23A12"],
+    "controlPrimary": ["#346BF1", "#1F5FD6"],
+    "controlPrimaryHover": ["#295CD2", "#1A51B8"],
+    "insetFill": ["#000000", "#54606D"]
+  },
+  "macShell": {
+    "canvas": ["#111111", "#FFFFFF"],
+    "toolCanvas": ["#181818", "#F2F2F2"],
+    "sidebarHover": ["#212121", "#EAEAEA"],
+    "sidebarSelected": ["#1F2D42", "#E8EEFA"],
+    "sidebarPinned": ["#1C1C1C", "#EEEEEE"],
+    "sidebarChip": ["#1C2534", "#DDE5F3"],
+    "field": ["#1C1C1C", "#E9E9E9"]
+  },
+  "increaseContrast": {
+    "boostRatio": 0.35,
+    "text": ["#FFFFFF", "#000000"],
+    "mutedText": ["#D0D6E0", "#3A3A3A"],
+    "faintText": ["#C0C7D2", "#454545"],
+    "accentInk": ["#B0D2FF", "#143F99"],
+    "sidebarHover": ["#2A2A2A", "#DFDFDF"],
+    "sidebarSelected": ["#283A57", "#DCE6F8"],
+    "sidebarPinned": ["#242424", "#E4E4E4"],
+    "sidebarChip": ["#25324A", "#CDD8EC"],
+    "field": ["#242424", "#E0E0E0"]
+  },
+  "space": {
+    "tight": 4,
+    "small": 8,
+    "treeIndent": 12,
+    "regular": 16,
+    "large": 24,
+    "row": 28
+  },
+  "radius": {
+    "small": 4,
+    "medium": 8,
+    "large": 12
+  },
+  "motion": {
+    "ripple": 1.1,
+    "pingGap": 0.42,
+    "pop": 0.28,
+    "settleHold": 1.6,
+    "spin": 1.0,
+    "hover": 0.12
+  },
+  "typography": {
+    "numeric": "tabular-nums"
+  },
+  "typeScale": {
+    "mac": {
+      "title": 17,
+      "body": 14,
+      "list": 13,
+      "secondary": 12,
+      "caption": 11,
+      "footnote": 10,
+      "code": 12.5
+    },
+    "android": {
+      "title": 18,
+      "body": 15,
+      "list": 14,
+      "secondary": 12,
+      "caption": 11,
+      "footnote": 10,
+      "code": 14
+    },
+    "windows": {
+      "title": 17,
+      "body": 14,
+      "list": 13,
+      "secondary": 12,
+      "caption": 11,
+      "footnote": 10,
+      "code": 12.5
+    }
+  },
+  "minimumTarget": {
+    "mac": 22,
+    "android": 48,
+    "windows": 32
+  }
+}

@@ -1,0 +1,25 @@
+Welcome to Claude Code v2.1.293
+..........................................................
+
+     *                                       █████▓▓░
+                                 *         ███▓░     ░░
+            ░░░░░░                        ███▓░
+    ░░░   ░░░░░░░░░░                      ███▓░
+   ░░░░░░░░░░░░░░░░░░░    *                ██▓░░      ▓
+                                             ░▓▓███▓▓░
+ *                                 ░░░░
+                                 ░░░░░░░░
+                               ░░░░░░░░░░░░░░░░
+       █████████                                        *
+      ██▄█████▄██                        *
+       █████████      *
+.......█ █   █ █..........................................
+
+ Using 3rd-party platforms
+
+ ❯ 1. Amazon Bedrock · interactive setup
+   2. Microsoft Foundry · opens docs
+   3. Google Vertex AI · interactive setup
+   4. Go back
+
+ Foundry: https://code.claude.com/docs/en/microsoft-foundry

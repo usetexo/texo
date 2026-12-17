@@ -1,0 +1,6 @@
+target/
+.build-app/
+.build-network/
+app/Vendor/
+texo-agent/target/
+.DS_Store

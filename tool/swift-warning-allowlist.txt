@@ -1,0 +1,6 @@
+# Swift/C warning exceptions. check-release.py and check-warnings.py require zero warnings in first-party code.
+# List only unavoidable warnings, such as an SDK-specific warning for an API needed to support macOS 14.4.
+#
+# Use three tab-separated fields per line.
+#   Path relative to app/<TAB>Exact warning without line or column numbers<TAB>Why the code cannot avoid it
+# Use <link> for linker warnings. Only shrink this list. Fix warnings in code or with #pragma whenever possible.

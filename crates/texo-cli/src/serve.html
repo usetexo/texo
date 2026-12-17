@@ -1,0 +1,256 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Context</title>
+<!--
+  This single screen covers the “view” action (ARCHITECTURE.md, decision 11).
+
+  Sort by status so phone users can see what needs their attention. The Mac sidebar
+  uses a folder tree for mouse navigation among dozens of tabs. A list of 5 to 20
+  sessions on a phone needs no folder navigation (decision 11c).
+
+  The broker already provides everything this screen needs via ListSessions and Subscribe.
+-->
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fff; --fg: #111; --dim: #6b7280; --line: #e5e7eb; --card: #fff;
+    --wait: #d97706; --busy: #2563eb; --dead: #dc2626; --idle: #9ca3af;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0b0d10; --fg: #e5e7eb; --dim: #9ca3af; --line: #1f2937; --card: #12151a; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    padding: max(12px, env(safe-area-inset-top)) 12px calc(24px + env(safe-area-inset-bottom));
+  }
+  h1 { font-size: 15px; font-weight: 600; margin: 0 0 2px; }
+  #sub { color: var(--dim); font-size: 13px; margin-bottom: 14px; }
+  .group { color: var(--dim); font-size: 12px; letter-spacing: .04em;
+           text-transform: uppercase; margin: 18px 0 6px; }
+  .row {
+    display: flex; gap: 10px; align-items: baseline; padding: 10px 12px;
+    border: 1px solid var(--line); border-radius: 10px; background: var(--card);
+    margin-bottom: 6px;
+  }
+  .dot { width: 8px; height: 8px; border-radius: 50%; flex: 0 0 auto;
+         transform: translateY(-1px); background: var(--idle); }
+  .dot.waiting { background: var(--wait); }
+  .dot.busy    { background: var(--busy); }
+  .dot.exited  { background: var(--dead); }
+  .name { font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .why  { color: var(--dim); font-size: 13px; margin-left: auto; flex: 0 0 auto;
+          padding-left: 8px; }
+  .machine { color: var(--dim); font-size: 12px; }
+  .note { color: var(--dim); font-size: 13px; padding: 10px 2px; }
+  .row { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  /* Overlay the conversation on the list to fit a single phone screen. */
+  #talk { position: fixed; inset: 0; background: var(--bg); overflow-y: auto; display: none;
+          padding: max(12px, env(safe-area-inset-top)) 12px calc(24px + env(safe-area-inset-bottom)); }
+  #talk.on { display: block; }
+  #back { position: sticky; top: 0; background: var(--bg); padding: 4px 0 10px;
+          display: flex; gap: 10px; align-items: baseline; }
+  #back button { font: inherit; background: none; border: none; color: var(--busy);
+                 padding: 0; cursor: pointer; }
+  #back .name { font-weight: 600; }
+  .turn { margin: 0 0 14px; }
+  .who { color: var(--dim); font-size: 12px; margin-bottom: 2px; }
+  .turn.user .body { border-left: 2px solid var(--line); padding-left: 10px; }
+  .body { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .tool { color: var(--dim); font-size: 13px; margin-top: 4px;
+          font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+          overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .tool b { font-weight: 600; color: var(--fg); font-family: inherit; }
+  .bad  { color: var(--dead); }
+</style>
+
+<h1>Context</h1>
+<div id="sub">连接中…</div>
+<div id="list"></div>
+
+<div id="talk">
+  <div id="back"><button onclick="closeTalk()">‹ 返回</button><span class="name"></span></div>
+  <div id="turns"></div>
+</div>
+
+<script>
+// Read the token from the incoming link once and include it in subsequent requests.
+const token = new URLSearchParams(location.search).get('t') || '';
+const H = { 'X-Texo-Token': token };
+
+// machine -> Map<id, session>. Keep a separate map for each machine. Random six-character
+// session IDs can collide across machines and overwrite entries in a shared map (decision 11c).
+const byMachine = new Map();
+const dead = new Set();
+
+const S = {
+  waiting: 0, busy: 1, exited: 2, idle: 3,
+  label: { waiting: '在等你', busy: '在跑', exited: '已退出', idle: '闲着' },
+};
+
+function kindOf(s) { return (s.state && s.state.state) || 'idle'; }
+
+// Match the priority order in Rust's display_name().
+// User-assigned name > current task reported by the agent > content title > launch command
+function nameOf(s) {
+  return s.title || s.task || s.content_title || (s.kind && s.kind.command) || s.id;
+}
+
+function why(s) {
+  const st = s.state || {};
+  if (st.state === 'waiting') return st.why || '要你看一眼';
+  if (st.state === 'busy') return st.what || '';
+  if (st.state === 'exited') return '退出码 ' + st.code;
+  return '';
+}
+
+function render() {
+  const rows = [];
+  for (const [machine, sessions] of byMachine) {
+    for (const s of sessions.values()) {
+      if (s.archived) continue;          // Omit every archived session from the mobile list.
+      rows.push({ machine, s, k: kindOf(s) });
+    }
+  }
+  rows.sort((a, b) => (S[a.k] - S[b.k]) || nameOf(a.s).localeCompare(nameOf(b.s)));
+
+  const list = document.getElementById('list');
+  list.innerHTML = '';
+  let last = null;
+  for (const r of rows) {
+    if (r.k !== last) {
+      last = r.k;
+      const h = document.createElement('div');
+      h.className = 'group';
+      h.textContent = S.label[r.k] || r.k;
+      list.appendChild(h);
+    }
+    const row = document.createElement('div');
+    row.className = 'row';
+    row.innerHTML =
+      '<span class="dot ' + r.k + '"></span>' +
+      '<span class="name"></span>' +
+      '<span class="machine"></span>' +
+      '<span class="why"></span>';
+    row.querySelector('.name').textContent = nameOf(r.s);
+    // Show machine names only when remotes are present. A single machine needs no label.
+    row.querySelector('.machine').textContent = byMachine.size > 1 ? r.machine : '';
+    row.querySelector('.why').textContent = why(r.s);
+    // Only agent sessions have readable conversations. Tapping a shell like zsh would just show an explanation.
+    if (r.s.agent) row.onclick = () => openTalk(r.machine, r.s);
+    else row.style.cursor = 'default';
+    list.appendChild(row);
+  }
+
+  const waiting = rows.filter(r => r.k === 'waiting').length;
+  const busy = rows.filter(r => r.k === 'busy').length;
+  const bad = [...dead];
+  document.getElementById('sub').innerHTML =
+    (waiting ? waiting + ' 个在等你 · ' : '') + busy + ' 个在跑 · 共 ' + rows.length +
+    (bad.length ? ' <span class="bad">· ' + bad.join('、') + ' 连不上</span>' : '');
+}
+
+async function connect(machine) {
+  const sessions = new Map();
+  byMachine.set(machine, sessions);
+
+  // Request the full snapshot before subscribing to events. Reversing the order can lose intervening changes.
+  try {
+    const r = await fetch('/r/' + machine, {
+      method: 'POST', headers: H, body: JSON.stringify({ seq: 1, req: 'list_sessions' }),
+    });
+    const d = await r.json();
+    if (d.res === 'sessions') for (const s of d.sessions) sessions.set(s.id, s);
+    else throw new Error(d.message || '拿不到列表');
+    dead.delete(machine);
+  } catch (e) {
+    // Report connection failures explicitly. An empty list would falsely imply the machine has no sessions.
+    // When another system owns the data, report its unavailability instead of guessing (decision 10b).
+    dead.add(machine);
+  }
+  render();
+
+  const es = new EventSource('/e/' + machine + '?t=' + encodeURIComponent(token));
+  es.onmessage = (ev) => {
+    let d; try { d = JSON.parse(ev.data); } catch { return; }
+    if (d.event === 'unreachable' || d.event === 'gone') {
+      // Report the loss of the remote endpoint when the event stream ends (decision 2b).
+      dead.add(machine);
+      es.close();
+      setTimeout(() => connect(machine), 3000);
+    } else if (d.event === 'session_added' || d.event === 'session_changed') {
+      sessions.set(d.session.id, d.session);
+    } else if (d.event === 'session_removed') {
+      sessions.delete(d.session);
+    } else return;
+    render();
+  };
+  es.onerror = () => { dead.add(machine); render(); };
+}
+
+// This covers reading a conversation before replying (decision 11b). Writing still needs a separate path to the PTY.
+async function openTalk(machine, s) {
+  document.getElementById('talk').classList.add('on');
+  document.querySelector('#back .name').textContent = nameOf(s);
+  const box = document.getElementById('turns');
+  box.innerHTML = '<div class="note">读对话…</div>';
+  try {
+    const r = await fetch('/r/' + machine, {
+      method: 'POST', headers: H,
+      body: JSON.stringify({ seq: 2, req: 'transcript', session: s.id, limit: 40 }),
+    });
+    const d = await r.json();
+    if (d.res !== 'transcript') throw new Error(d.message || '读不到');
+    box.innerHTML = '';
+    if (!d.turns.length) { box.innerHTML = '<div class="note">这段对话还没有内容</div>'; return; }
+    for (const t of d.turns) box.appendChild(turnEl(t));
+    // Scroll to the end to show what just happened.
+    window.scrollTo(0, document.getElementById('talk').scrollHeight);
+    document.getElementById('talk').scrollTop = 1e9;
+  } catch (e) {
+    // Report read failures explicitly. An empty conversation would imply the agent has said nothing (decision 10b).
+    box.innerHTML = '';
+    const n = document.createElement('div');
+    n.className = 'note bad';
+    n.textContent = String(e.message || e);
+    box.appendChild(n);
+  }
+}
+
+function turnEl(t) {
+  const el = document.createElement('div');
+  el.className = 'turn ' + t.role;
+  const who = document.createElement('div');
+  who.className = 'who';
+  who.textContent = t.role === 'user' ? '你' : 'agent';
+  el.appendChild(who);
+  if (t.text) {
+    const b = document.createElement('div');
+    b.className = 'body';
+    b.textContent = t.text;
+    el.appendChild(b);
+  }
+  for (const c of (t.tools || [])) {
+    const d = document.createElement('div');
+    d.className = 'tool';
+    d.innerHTML = '<b></b> ';
+    d.querySelector('b').textContent = c.name;
+    d.append(c.summary || '');
+    el.appendChild(d);
+  }
+  return el;
+}
+
+function closeTalk() { document.getElementById('talk').classList.remove('on'); }
+// The phone's Back button should close the conversation while keeping the page open.
+window.addEventListener('popstate', closeTalk);
+
+(async () => {
+  const r = await fetch('/m', { headers: H });
+  const list = await r.json();
+  if (!list.length) { document.getElementById('sub').textContent = '这台机器上没有 broker'; return; }
+  for (const m of list) connect(m);
+})();
+</script>

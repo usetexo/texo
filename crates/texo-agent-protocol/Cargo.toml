@@ -1,0 +1,17 @@
+[package]
+name = "texo-agent-protocol"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Provider-neutral superset contract for texo agent panels"
+
+[dependencies]
+serde_json = "1"
+
+percent-encoding = "2"
+serde = { version = "1", features = ["derive"], optional = true }
+serde_yaml = { version = "0.9", optional = true }
+rusqlite = { version = "0.32.1", features = ["bundled"], optional = true }
+
+[features]
+minimax-profile = ["dep:serde", "dep:serde_yaml", "dep:rusqlite"]

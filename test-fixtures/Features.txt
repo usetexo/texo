@@ -1,0 +1,4 @@
+const val READ_AGENT_HISTORY = "read_agent_history"
+const val ATTACH_AGENT = "attach_agent"
+const val TRANSCRIPT = "transcript"
+const val RUNTIME_SOURCES = "runtime_sources"

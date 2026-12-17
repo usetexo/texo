@@ -1,0 +1,16 @@
+[package]
+name = "texo-processes"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+texo-proto.workspace = true
+tokio.workspace = true
+rustix.workspace = true
+
+[target.'cfg(any(target_os = "macos", target_os = "linux"))'.dependencies]
+libc = "0.2"
+
+[dev-dependencies]
+tempfile = "3"

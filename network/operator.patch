@@ -1,0 +1,13 @@
+--- a/ipn/ipnlocal/local.go
++++ b/ipn/ipnlocal/local.go
+@@ -7634,6 +7634,10 @@
+ // OperatorUserName returns the current pref's OperatorUser's name, or the
+ // empty string if none.
+ func (b *LocalBackend) OperatorUserName() string {
++	// ctx keeps the administrator-approved operator across profile resets/logout.
++	if operator := envknob.String("TEXO_NETWORK_OPERATOR"); operator != "" {
++		return operator
++	}
+ 	b.mu.Lock()
+ 	defer b.mu.Unlock()
+ 	prefs := b.pm.CurrentPrefs()

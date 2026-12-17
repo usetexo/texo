@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "releases": {
+    "linux-x86_64": {
+      "version": "aaaaaaa",
+      "platform": "linux",
+      "arch": "x86_64",
+      "file": "texo-core-aaaaaaa-linux-x86_64.tar.gz",
+      "sha256": "961d4763d81297ec5e47d10ba5a75e00818cc38f7a50ca6f632fed540e94144e",
+      "bytes": 2310,
+      "build": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "versionCode": 123,
+      "url": "https://updates.example.org/core/releases/texo-core-aaaaaaa-linux-x86_64.tar.gz"
+    }
+  }
+}

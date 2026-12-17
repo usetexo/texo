@@ -1,0 +1,16 @@
+[package]
+name = "texo-storage"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+rusqlite = { version = "0.32.1", features = ["bundled"] }
+serde_json.workspace = true
+libc = "0.2"
+sha2 = "0.10"
+
+[dev-dependencies]
+texo-crypto = { path = "../texo-crypto" }
+tempfile = "3"

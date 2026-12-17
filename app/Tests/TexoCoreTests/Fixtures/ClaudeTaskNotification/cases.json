@@ -1,0 +1,128 @@
+[
+  {
+    "name": "screenshot",
+    "text": "<task-notification>\n<task-id>bfb2gl6b6</task-id>\n<tool-use-id>toolu_01RqDpA3LB6z2zker7niWca9</tool-use-id>\n<output-file>/tmp/claude-0/-root/5e1bc0a2-b9fc-44a7-b2cf-0ead4fd49bb2/tasks/bfb2gl6b6.output</output-file>\n<status>completed</status>\n<summary>Background command \"Wait for the episode 3 render to finish, then check the output video\" completed (exit code 0)</summary>\n</task-notification>",
+    "notice": "后台任务已完成：Background command \"Wait for the episode 3 render to finish, then check the output video\" completed (exit code 0)",
+    "notice_en": "Background task completed: Background command \"Wait for the episode 3 render to finish, then check the output video\" completed (exit code 0)"
+  },
+  {
+    "name": "failed",
+    "text": "<task-notification>\n<task-id>bfb2gl6b6</task-id>\n<tool-use-id>toolu_01RqDpA3LB6z2zker7niWca9</tool-use-id>\n<output-file>/tmp/claude-0/-root/5e1bc0a2-b9fc-44a7-b2cf-0ead4fd49bb2/tasks/bfb2gl6b6.output</output-file>\n<status>failed</status>\n<summary>任务摘要</summary>\n</task-notification>",
+    "notice": "后台任务失败：任务摘要",
+    "notice_en": "Background task failed: 任务摘要"
+  },
+  {
+    "name": "killed",
+    "text": "<task-notification>\n<task-id>bfb2gl6b6</task-id>\n<tool-use-id>toolu_01RqDpA3LB6z2zker7niWca9</tool-use-id>\n<output-file>/tmp/claude-0/-root/5e1bc0a2-b9fc-44a7-b2cf-0ead4fd49bb2/tasks/bfb2gl6b6.output</output-file>\n<status>killed</status>\n<summary>任务摘要</summary>\n</task-notification>",
+    "notice": "后台任务已停止：任务摘要",
+    "notice_en": "Background task stopped: 任务摘要"
+  },
+  {
+    "name": "stopped",
+    "text": "<task-notification>\n<task-id>bfb2gl6b6</task-id>\n<tool-use-id>toolu_01RqDpA3LB6z2zker7niWca9</tool-use-id>\n<output-file>/tmp/claude-0/-root/5e1bc0a2-b9fc-44a7-b2cf-0ead4fd49bb2/tasks/bfb2gl6b6.output</output-file>\n<status>stopped</status>\n<summary>任务摘要</summary>\n</task-notification>",
+    "notice": "后台任务已停止：任务摘要",
+    "notice_en": "Background task stopped: 任务摘要"
+  },
+  {
+    "name": "cancelled",
+    "text": "<task-notification>\n<task-id>bfb2gl6b6</task-id>\n<tool-use-id>toolu_01RqDpA3LB6z2zker7niWca9</tool-use-id>\n<output-file>/tmp/claude-0/-root/5e1bc0a2-b9fc-44a7-b2cf-0ead4fd49bb2/tasks/bfb2gl6b6.output</output-file>\n<status>cancelled</status>\n<summary>任务摘要</summary>\n</task-notification>",
+    "notice": "后台任务已取消：任务摘要",
+    "notice_en": "Background task cancelled: 任务摘要"
+  },
+  {
+    "name": "paused",
+    "text": "<task-notification>\n<task-id>bfb2gl6b6</task-id>\n<tool-use-id>toolu_01RqDpA3LB6z2zker7niWca9</tool-use-id>\n<output-file>/tmp/claude-0/-root/5e1bc0a2-b9fc-44a7-b2cf-0ead4fd49bb2/tasks/bfb2gl6b6.output</output-file>\n<status>paused</status>\n<summary>任务摘要</summary>\n</task-notification>",
+    "notice": "后台任务更新（paused）：任务摘要",
+    "notice_en": "Background task update (paused): 任务摘要"
+  },
+  {
+    "name": "literal shell operators",
+    "text": "<task-notification>\n<task-id>bfb2gl6b6</task-id>\n<tool-use-id>toolu_01RqDpA3LB6z2zker7niWca9</tool-use-id>\n<output-file>/tmp/claude-0/-root/5e1bc0a2-b9fc-44a7-b2cf-0ead4fd49bb2/tasks/bfb2gl6b6.output</output-file>\n<status>completed</status>\n<summary>Check a < b && c > d\n中文 & emoji 🐰</summary>\n</task-notification>",
+    "notice": "后台任务已完成：Check a < b && c > d\n中文 & emoji 🐰",
+    "notice_en": "Background task completed: Check a < b && c > d\n中文 & emoji 🐰"
+  },
+  {
+    "name": "whitespace",
+    "text": " \n<task-notification>\n<task-id>bfb2gl6b6</task-id>\n<tool-use-id>toolu_01RqDpA3LB6z2zker7niWca9</tool-use-id>\n<output-file>/tmp/claude-0/-root/5e1bc0a2-b9fc-44a7-b2cf-0ead4fd49bb2/tasks/bfb2gl6b6.output</output-file>\n<status>completed</status>\n<summary>渲染完成</summary>\n</task-notification>\n ",
+    "notice": "后台任务已完成：渲染完成",
+    "notice_en": "Background task completed: 渲染完成"
+  },
+  {
+    "name": "multiple",
+    "text": "<task-notification>\n<task-id>bfb2gl6b6</task-id>\n<tool-use-id>toolu_01RqDpA3LB6z2zker7niWca9</tool-use-id>\n<output-file>/tmp/claude-0/-root/5e1bc0a2-b9fc-44a7-b2cf-0ead4fd49bb2/tasks/bfb2gl6b6.output</output-file>\n<status>completed</status>\n<summary>渲染完成</summary>\n</task-notification>\n<task-notification>\n<task-id>task-2</task-id>\n<tool-use-id>toolu_01RqDpA3LB6z2zker7niWca9</tool-use-id>\n<output-file>/tmp/claude-0/-root/5e1bc0a2-b9fc-44a7-b2cf-0ead4fd49bb2/tasks/task-2.output</output-file>\n<status>failed</status>\n<summary>校验失败</summary>\n</task-notification>",
+    "notice": "后台任务已完成：渲染完成\n后台任务失败：校验失败",
+    "notice_en": "Background task completed: 渲染完成\nBackground task failed: 校验失败"
+  },
+  {
+    "name": "empty",
+    "text": "",
+    "notice": null,
+    "notice_en": null
+  },
+  {
+    "name": "mention",
+    "text": "解释 <task-notification> 的含义",
+    "notice": null,
+    "notice_en": null
+  },
+  {
+    "name": "quoted",
+    "text": "```xml\n<task-notification>\n<task-id>bfb2gl6b6</task-id>\n<tool-use-id>toolu_01RqDpA3LB6z2zker7niWca9</tool-use-id>\n<output-file>/tmp/claude-0/-root/5e1bc0a2-b9fc-44a7-b2cf-0ead4fd49bb2/tasks/bfb2gl6b6.output</output-file>\n<status>completed</status>\n<summary>Background command \"Wait for the episode 3 render to finish, then check the output video\" completed (exit code 0)</summary>\n</task-notification>\n```",
+    "notice": null,
+    "notice_en": null
+  },
+  {
+    "name": "prefixed",
+    "text": "用户说明\n<task-notification>\n<task-id>bfb2gl6b6</task-id>\n<tool-use-id>toolu_01RqDpA3LB6z2zker7niWca9</tool-use-id>\n<output-file>/tmp/claude-0/-root/5e1bc0a2-b9fc-44a7-b2cf-0ead4fd49bb2/tasks/bfb2gl6b6.output</output-file>\n<status>completed</status>\n<summary>Background command \"Wait for the episode 3 render to finish, then check the output video\" completed (exit code 0)</summary>\n</task-notification>",
+    "notice": null,
+    "notice_en": null
+  },
+  {
+    "name": "suffix",
+    "text": "<task-notification>\n<task-id>bfb2gl6b6</task-id>\n<tool-use-id>toolu_01RqDpA3LB6z2zker7niWca9</tool-use-id>\n<output-file>/tmp/claude-0/-root/5e1bc0a2-b9fc-44a7-b2cf-0ead4fd49bb2/tasks/bfb2gl6b6.output</output-file>\n<status>completed</status>\n<summary>Background command \"Wait for the episode 3 render to finish, then check the output video\" completed (exit code 0)</summary>\n</task-notification>\n用户补充",
+    "notice": null,
+    "notice_en": null
+  },
+  {
+    "name": "partial",
+    "text": "<task-notification>\n<task-id>bfb2gl6b6</task-id>\n<tool-use-id>toolu_01RqDpA3LB6z2zker7niWca9</tool-use-id>\n<output-file>/tmp/claude-0/-root/5e1bc0a2-b9fc-44a7-b2cf-0ead4fd49bb2/tasks/bfb2gl6b6.output</output-file>\n<status>completed</status>\n<summary>Background command \"Wait for the episode 3 render to finish, then check the output video\" completed (exit code 0)</summary>\n",
+    "notice": null,
+    "notice_en": null
+  },
+  {
+    "name": "missing task",
+    "text": "<task-notification>\n\n<tool-use-id>toolu_01RqDpA3LB6z2zker7niWca9</tool-use-id>\n<output-file>/tmp/claude-0/-root/5e1bc0a2-b9fc-44a7-b2cf-0ead4fd49bb2/tasks/bfb2gl6b6.output</output-file>\n<status>completed</status>\n<summary>Background command \"Wait for the episode 3 render to finish, then check the output video\" completed (exit code 0)</summary>\n</task-notification>",
+    "notice": null,
+    "notice_en": null
+  },
+  {
+    "name": "empty summary",
+    "text": "<task-notification>\n<task-id>bfb2gl6b6</task-id>\n<tool-use-id>toolu_01RqDpA3LB6z2zker7niWca9</tool-use-id>\n<output-file>/tmp/claude-0/-root/5e1bc0a2-b9fc-44a7-b2cf-0ead4fd49bb2/tasks/bfb2gl6b6.output</output-file>\n<status>completed</status>\n<summary> </summary>\n</task-notification>",
+    "notice": null,
+    "notice_en": null
+  },
+  {
+    "name": "invalid status",
+    "text": "<task-notification>\n<task-id>bfb2gl6b6</task-id>\n<tool-use-id>toolu_01RqDpA3LB6z2zker7niWca9</tool-use-id>\n<output-file>/tmp/claude-0/-root/5e1bc0a2-b9fc-44a7-b2cf-0ead4fd49bb2/tasks/bfb2gl6b6.output</output-file>\n<status>a b</status>\n<summary>Background command \"Wait for the episode 3 render to finish, then check the output video\" completed (exit code 0)</summary>\n</task-notification>",
+    "notice": null,
+    "notice_en": null
+  },
+  {
+    "name": "duplicate status",
+    "text": "<task-notification>\n<task-id>bfb2gl6b6</task-id>\n<tool-use-id>toolu_01RqDpA3LB6z2zker7niWca9</tool-use-id>\n<output-file>/tmp/claude-0/-root/5e1bc0a2-b9fc-44a7-b2cf-0ead4fd49bb2/tasks/bfb2gl6b6.output</output-file>\n<status>completed</status><status>failed</status>\n<summary>Background command \"Wait for the episode 3 render to finish, then check the output video\" completed (exit code 0)</summary>\n</task-notification>",
+    "notice": null,
+    "notice_en": null
+  },
+  {
+    "name": "nested",
+    "text": "<task-notification>\n<task-id>bfb2gl6b6</task-id>\n<tool-use-id>toolu_01RqDpA3LB6z2zker7niWca9</tool-use-id>\n<output-file>/tmp/claude-0/-root/5e1bc0a2-b9fc-44a7-b2cf-0ead4fd49bb2/tasks/bfb2gl6b6.output</output-file>\n<status>completed</status>\n<task-notification><summary>Background command \"Wait for the episode 3 render to finish, then check the output video\" completed (exit code 0)</summary>\n</task-notification>",
+    "notice": null,
+    "notice_en": null
+  },
+  {
+    "name": "mixed batch",
+    "text": "<task-notification>\n<task-id>bfb2gl6b6</task-id>\n<tool-use-id>toolu_01RqDpA3LB6z2zker7niWca9</tool-use-id>\n<output-file>/tmp/claude-0/-root/5e1bc0a2-b9fc-44a7-b2cf-0ead4fd49bb2/tasks/bfb2gl6b6.output</output-file>\n<status>completed</status>\n<summary>Background command \"Wait for the episode 3 render to finish, then check the output video\" completed (exit code 0)</summary>\n</task-notification>\n<task-notification>\n\n<tool-use-id>toolu_01RqDpA3LB6z2zker7niWca9</tool-use-id>\n<output-file>/tmp/claude-0/-root/5e1bc0a2-b9fc-44a7-b2cf-0ead4fd49bb2/tasks/bfb2gl6b6.output</output-file>\n<status>completed</status>\n<summary>Background command \"Wait for the episode 3 render to finish, then check the output video\" completed (exit code 0)</summary>\n</task-notification>",
+    "notice": null,
+    "notice_en": null
+  }
+]

@@ -1,0 +1,16 @@
+Old conversation and tool output above the live question.
+───────────────────────────────────────────────────────────────────────────
+← ☒ Web 形式  □ 发布  ✔ Submit →
+───────────────────────────────────────────────────────────────────────────
+│ 做好之后直接公网发布吗？（会上传视频到公开桶、在 example-service 新增一个 game/play 条目）
+
+  1. 做完直接发布
+     按 example-project 的流程：preflight 构建树 → 传 TOS → 壳到 R2 → 入库 →
+     公网验收，写 CHANGELOG。
+  2. 做完先给我看
+     先出本地预览链接 / 截图，我确认后再发布。
+❯ 3. Type something.
+───────────────────────────────────────────────────────────────────────────
+  4. Chat about this
+
+Enter to select · Tab/Arrow keys to navigate · ctrl+g to edit in vim · esc to cancel

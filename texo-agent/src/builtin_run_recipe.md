@@ -1,0 +1,3 @@
+Create a reproducible project run recipe, as explicitly requested by the user. Inspect the real build and launch commands, successfully launch the actual application, and check its entry point before documenting them.
+
+Save the working recipe in .texo/skills/run-<project>/SKILL.md with matching name and description. Include prerequisites, launch configuration, expected entry point, useful logs and how to stop owned processes. Prefer preview_server for web applications. Preserve correct existing recipes. Exclude credentials, temporary PIDs, incidental ports and permission grants. Do not present an untested command as a verified recipe.

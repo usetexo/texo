@@ -1,0 +1,16 @@
+{
+  "channelKey": "+bVs79wEtevN9q/glM0FVtaTfk2VdHXPon11BpV1+Gg=",
+  "epoch": "EREREREREREREREREREREQ==",
+  "name": "core",
+  "records": [
+    {
+      "plain": "hello relay",
+      "sealed": "AAAAG93ytzo7ID0/8Yt16sdWoiFpJOSOaoFBMEXqPA=="
+    },
+    {
+      "plain": "second record",
+      "sealed": "AAAAHWnN6e9lMFJHDAKEzedrtr3P26n3zaLIAu+eTUKr"
+    }
+  ],
+  "vaultKey": "WlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlo="
+}

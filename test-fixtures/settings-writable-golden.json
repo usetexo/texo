@@ -1,0 +1,16 @@
+{
+  "writable": [
+    "homePage",
+    "agentDefaultView",
+    "agentRememberView",
+    "newSessionProgram",
+    "webEngine",
+    "webIdleMinutes",
+    "webAutoPictureInPicture",
+    "syncWebTabs",
+    "syncSidebar",
+    "miniPlayerBarHidden",
+    "claudeAgentsEnabled",
+    "claudeLaunchMode"
+  ]
+}

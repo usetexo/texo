@@ -1,0 +1,15 @@
+[package]
+name = "texo-client-tools"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "L2 modules/client-tools: shared UTF-16 Markdown engine and pure client domain parsers (excluded from headless node builds)"
+
+[dependencies]
+texo-crypto = { path = "../texo-crypto" }
+anyhow.workspace = true
+base64 = "0.22"
+hmac = "0.12"
+serde.workspace = true
+serde_json.workspace = true
+sha2 = "0.10"

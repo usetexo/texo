@@ -1,0 +1,30 @@
+[package]
+name = "texo-layout"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["rlib", "staticlib", "cdylib"]
+
+[features]
+default = []
+client-tools = ["dep:texo-client-tools"]
+transport = ["dep:texo-transport"]
+
+[dependencies]
+texo-storage = { path = "../texo-storage" }
+texo-crypto = { path = "../texo-crypto" }
+texo-proto.workspace = true
+texo-client-tools = { path = "../texo-client-tools", optional = true }
+texo-transport = { path = "../texo-transport", optional = true }
+anyhow.workspace = true
+serde.workspace = true
+serde_json = { workspace = true, features = ["float_roundtrip"] }
+rand.workspace = true
+base64 = "0.22"
+sha2 = "0.10"
+zeroize = "1"
+flate2 = { version = "1", default-features = false, features = ["zlib-rs"] }
+rustix.workspace = true
+rusqlite = { version = "0.32.1", features = ["bundled"] }

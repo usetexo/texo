@@ -1,0 +1,74 @@
+[
+  {
+    "name": "continuation",
+    "text": "This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.\n\nSummary:\nEarlier task facts.",
+    "notice": "上下文已压缩",
+    "notice_en": "Context compacted"
+  },
+  {
+    "name": "screenshot-shape",
+    "text": "This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.\n\n<system-reminder>\n<tools-used-before-summary>Bash, Read</tools-used-before-summary>\n</system-reminder>\nSummary:\n1. Primary Request and Intent:\n- 修复并发布游戏。",
+    "notice": "上下文已压缩",
+    "notice_en": "Context compacted"
+  },
+  {
+    "name": "wrapped-header",
+    "text": "This session is being continued from a previous conversation that ran out of context.\nThe summary below covers the earlier portion of the conversation.\n\nSummary:\nEarlier task facts.",
+    "notice": "上下文已压缩",
+    "notice_en": "Context compacted"
+  },
+  {
+    "name": "surrounding-whitespace",
+    "text": " \nThis session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.\n\n<system-reminder>\n<tools-used-before-summary>Bash, Read</tools-used-before-summary>\n</system-reminder>\nSummary:\n1. Primary Request and Intent:\n- 修复并发布游戏。\n ",
+    "notice": "上下文已压缩",
+    "notice_en": "Context compacted"
+  },
+  {
+    "name": "quoted",
+    "text": "> This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.\n\n<system-reminder>\n<tools-used-before-summary>Bash, Read</tools-used-before-summary>\n</system-reminder>\nSummary:\n1. Primary Request and Intent:\n- 修复并发布游戏。",
+    "notice": null,
+    "notice_en": null
+  },
+  {
+    "name": "code-fence",
+    "text": "```text\nThis session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.\n\n<system-reminder>\n<tools-used-before-summary>Bash, Read</tools-used-before-summary>\n</system-reminder>\nSummary:\n1. Primary Request and Intent:\n- 修复并发布游戏。\n```",
+    "notice": null,
+    "notice_en": null
+  },
+  {
+    "name": "user-question",
+    "text": "解释这段内容：\nThis session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.\n\n<system-reminder>\n<tools-used-before-summary>Bash, Read</tools-used-before-summary>\n</system-reminder>\nSummary:\n1. Primary Request and Intent:\n- 修复并发布游戏。",
+    "notice": null,
+    "notice_en": null
+  },
+  {
+    "name": "header-only",
+    "text": "This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.",
+    "notice": null,
+    "notice_en": null
+  },
+  {
+    "name": "empty-summary",
+    "text": "This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.\nSummary:\n ",
+    "notice": null,
+    "notice_en": null
+  },
+  {
+    "name": "unclosed-reminder",
+    "text": "This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.\n<system-reminder>\nSummary:\nExample",
+    "notice": null,
+    "notice_en": null
+  },
+  {
+    "name": "ordinary-summary",
+    "text": "Summary:\nMy own summary.",
+    "notice": null,
+    "notice_en": null
+  },
+  {
+    "name": "ordinary-reminder",
+    "text": "<system-reminder>Remember this.</system-reminder>",
+    "notice": null,
+    "notice_en": null
+  }
+]

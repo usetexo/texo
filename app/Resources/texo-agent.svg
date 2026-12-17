@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Texo Agent</title>
+  <defs>
+    <linearGradient id="tile" x2="0.25" y2="1">
+      <stop stop-color="#343D48"/>
+      <stop offset="1" stop-color="#14161A"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="url(#tile)" stroke="#556577"/>
+  <path fill="#F0F2F4" d="M11 15h21l-4 5H15zm22 0h20l-4 5H37l-5 7v25l-4-4V23z"/>
+  <path fill="#8DCCFF" d="M38 21h11l-4 5h-8v22l-4 4V28z"/>
+</svg>

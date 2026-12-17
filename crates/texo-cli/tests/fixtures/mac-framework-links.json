@@ -1,0 +1,22 @@
+[
+  {"path":"Texo.app/Contents/Frameworks/Electron Framework.framework/Versions/Current","target":"A","valid":true},
+  {"path":"Texo.app/Contents/Frameworks/Electron Framework.framework/Electron Framework","target":"Versions/Current/Electron Framework","valid":true},
+  {"path":"Texo.app/Contents/Frameworks/Electron Framework.framework/Resources","target":"Versions/Current/Resources","valid":true},
+  {"path":"Texo.app/Contents/Frameworks/Electron Framework.framework/Helpers","target":"Versions/Current/Helpers","valid":true},
+  {"path":"Texo.app/Contents/Frameworks/Electron Framework.framework/Libraries","target":"Versions/Current/Libraries","valid":true},
+  {"path":"Texo.app/Contents/Frameworks/Texo Browser.app/Contents/Frameworks/Mantle.framework/Versions/Current","target":"A.1_2-3","valid":true},
+  {"path":"Texo.app/Contents/Frameworks/X.framework/Versions/Current","target":"Current","valid":false},
+  {"path":"Texo.app/Contents/Frameworks/X.framework/Versions/Current","target":"..","valid":false},
+  {"path":"Texo.app/Contents/Frameworks/X.framework/Versions/Current","target":"../A","valid":false},
+  {"path":"Texo.app/Contents/Frameworks/X.framework/Versions/Current","target":"/tmp/A","valid":false},
+  {"path":"Texo.app/Contents/Frameworks/X.framework/Versions/Current","target":"A/B","valid":false},
+  {"path":"Texo.app/Contents/Frameworks/X.framework/Versions/Current","target":"A\\B","valid":false},
+  {"path":"Texo.app/Contents/Frameworks/X.framework/Versions/Current","target":"A\n","valid":false},
+  {"path":"Texo.app/Contents/Frameworks/X.framework/Resources","target":"Versions/Current/../Resources","valid":false},
+  {"path":"Texo.app/Contents/Frameworks/X.framework/Resources","target":"/tmp/Resources","valid":false},
+  {"path":"Texo.app/Contents/Frameworks/X.framework/Resources","target":"Versions/Current/Libraries","valid":false},
+  {"path":"Texo.app/Contents/Frameworks/X.framework/Unknown","target":"Versions/Current/Unknown","valid":false},
+  {"path":"Texo.app/Contents/Frameworks/X.framework/Versions/A/Resources","target":"Versions/Current/Resources","valid":false},
+  {"path":"Texo.app/Contents/Frameworks/plain/Resources","target":"Versions/Current/Resources","valid":false},
+  {"path":"Texo.app/Contents/MacOS/X.framework/Resources","target":"Versions/Current/Resources","valid":false}
+]

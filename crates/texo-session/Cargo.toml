@@ -1,0 +1,32 @@
+[package]
+name = "texo-session"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Per-session Texo host process owning a PTY and server-side terminal state"
+
+[lib]
+name = "texo_session"
+path = "src/lib.rs"
+
+[dependencies]
+texo-processes = { path = "../texo-processes" }
+base64 = "0.22"
+texo-cli = { path = "../texo-cli" }
+texo-io.workspace = true
+texo-proto.workspace = true
+anyhow.workspace = true
+rustix.workspace = true
+clap.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+portable-pty.workspace = true
+libghostty-vt.workspace = true
+
+[dev-dependencies]
+tempfile = "3"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+libc = "0.2"

@@ -1,0 +1,13 @@
+{
+  "version": "1.104.1",
+  "repository": "https://github.com/tailscale/tailscale.git",
+  "commit": "9a522a9786c97eb7910c01ccb7bd66557b04c910",
+  "go": "go1.27.1",
+  "license": "BSD-3-Clause",
+  "texo_patch": {
+    "path": "network/operator.patch",
+    "sha256": "043e4c3d722fc359dabb966ba7b91cfdb1aeae83d620e363582690a27197d18d",
+    "source": "ipn/ipnlocal/local.go",
+    "source_sha256": "a7d012ab96e412c6bced3dee5b7be3650dc050b5c33052722627b4778dd27f25"
+  }
+}

@@ -1,0 +1,319 @@
+{
+  "operations": [
+    {
+      "kind": "workspace-operation-v1",
+      "id": "seed",
+      "actor": "legacy",
+      "counter": 0,
+      "intent": "seed",
+      "changes": [
+        {
+          "path": [
+            "workspace",
+            "one",
+            "name"
+          ],
+          "value": "Ik9uZSI="
+        },
+        {
+          "path": [
+            "workspace",
+            "one",
+            "order"
+          ],
+          "value": "MA=="
+        },
+        {
+          "path": [
+            "workspace",
+            "two",
+            "name"
+          ],
+          "value": "IlR3byI="
+        },
+        {
+          "path": [
+            "workspace",
+            "two",
+            "order"
+          ],
+          "value": "Mg=="
+        },
+        {
+          "path": [
+            "folder",
+            "group",
+            "workspace"
+          ],
+          "value": "Im9uZSI="
+        },
+        {
+          "path": [
+            "folder",
+            "group",
+            "name"
+          ],
+          "value": "Ikdyb3VwIg=="
+        },
+        {
+          "path": [
+            "folder",
+            "group",
+            "position"
+          ],
+          "value": "Ik0i"
+        },
+        {
+          "path": [
+            "session",
+            "mac-one/a",
+            "workspace"
+          ],
+          "value": "Im9uZSI="
+        },
+        {
+          "path": [
+            "session",
+            "mac-one/a",
+            "position"
+          ],
+          "value": "IkEi"
+        },
+        {
+          "path": [
+            "session",
+            "mac-one/b",
+            "workspace"
+          ],
+          "value": "Im9uZSI="
+        },
+        {
+          "path": [
+            "session",
+            "mac-one/b",
+            "position"
+          ],
+          "value": "Ik4i"
+        },
+        {
+          "path": [
+            "session",
+            "mac-one/c",
+            "workspace"
+          ],
+          "value": "Im9uZSI="
+        },
+        {
+          "path": [
+            "session",
+            "mac-one/c",
+            "position"
+          ],
+          "value": "Iloi"
+        }
+      ]
+    },
+    {
+      "kind": "workspace-operation-v1",
+      "id": "move-mac",
+      "actor": "mac-one",
+      "counter": 2,
+      "intent": "edit",
+      "changes": [
+        {
+          "path": [
+            "session",
+            "mac-one/a",
+            "workspace"
+          ],
+          "value": "InR3byI="
+        },
+        {
+          "path": [
+            "session",
+            "mac-one/a",
+            "folder"
+          ]
+        },
+        {
+          "path": [
+            "session",
+            "mac-one/a",
+            "position"
+          ],
+          "value": "IkMi"
+        }
+      ]
+    },
+    {
+      "kind": "workspace-operation-v1",
+      "id": "move-phone",
+      "actor": "phone-two",
+      "counter": 2,
+      "intent": "edit",
+      "changes": [
+        {
+          "path": [
+            "session",
+            "mac-one/a",
+            "workspace"
+          ],
+          "value": "Im9uZSI="
+        },
+        {
+          "path": [
+            "session",
+            "mac-one/a",
+            "folder"
+          ],
+          "value": "Imdyb3VwIg=="
+        },
+        {
+          "path": [
+            "session",
+            "mac-one/a",
+            "position"
+          ],
+          "value": "IlUi"
+        }
+      ]
+    },
+    {
+      "kind": "workspace-operation-v1",
+      "id": "delete-group",
+      "actor": "mac-one",
+      "counter": 1,
+      "intent": "edit",
+      "changes": [
+        {
+          "path": [
+            "folder",
+            "group",
+            "deleted"
+          ],
+          "value": "dHJ1ZQ=="
+        }
+      ]
+    },
+    {
+      "kind": "workspace-operation-v1",
+      "id": "rename",
+      "actor": "phone-two",
+      "counter": 3,
+      "intent": "edit",
+      "changes": [
+        {
+          "path": [
+            "workspace",
+            "one",
+            "name"
+          ],
+          "value": "IlJlbmFtZWQi"
+        }
+      ]
+    },
+    {
+      "kind": "workspace-operation-v1",
+      "id": "status",
+      "actor": "mac-one",
+      "counter": 4,
+      "intent": "edit",
+      "changes": [
+        {
+          "path": [
+            "session",
+            "mac-one/c",
+            "status"
+          ],
+          "value": "ImRvaW5nIg=="
+        }
+      ]
+    },
+    {
+      "id": "cwd-original",
+      "actor": "directory-fixture",
+      "counter": 1,
+      "intent": "edit",
+      "changes": [
+        {
+          "path": [
+            "workspace",
+            "one",
+            "cwd",
+            "machine-cwd"
+          ],
+          "value": "Ii9vbGQi"
+        }
+      ],
+      "kind": "workspace-operation-v1"
+    },
+    {
+      "id": "cwd-polluted",
+      "actor": "directory-fixture",
+      "counter": 2,
+      "intent": "edit",
+      "changes": [
+        {
+          "path": [
+            "workspace",
+            "one",
+            "cwd",
+            "@@@machine-cwd"
+          ],
+          "value": "Ii9uZXci"
+        }
+      ],
+      "kind": "workspace-operation-v1"
+    },
+    {
+      "id": "cwd-removed-old",
+      "actor": "directory-fixture",
+      "counter": 1,
+      "intent": "edit",
+      "changes": [
+        {
+          "path": [
+            "workspace",
+            "one",
+            "cwd",
+            "removed-machine"
+          ],
+          "value": "Ii9yZW1vdmVkIg=="
+        }
+      ],
+      "kind": "workspace-operation-v1"
+    },
+    {
+      "id": "cwd-removed",
+      "actor": "directory-fixture",
+      "counter": 3,
+      "intent": "edit",
+      "changes": [
+        {
+          "path": [
+            "workspace",
+            "one",
+            "cwd",
+            "@@removed-machine"
+          ]
+        }
+      ],
+      "kind": "workspace-operation-v1"
+    }
+  ],
+  "expected": {
+    "[\"workspace\",\"one\",\"name\"]": "IlJlbmFtZWQi",
+    "[\"workspace\",\"one\",\"order\"]": "MA==",
+    "[\"workspace\",\"two\",\"name\"]": "IlR3byI=",
+    "[\"workspace\",\"two\",\"order\"]": "Mg==",
+    "[\"session\",\"mac-one/a\",\"workspace\"]": "Im9uZSI=",
+    "[\"session\",\"mac-one/a\",\"position\"]": "IlUi",
+    "[\"session\",\"mac-one/b\",\"workspace\"]": "Im9uZSI=",
+    "[\"session\",\"mac-one/b\",\"position\"]": "Ik4i",
+    "[\"session\",\"mac-one/c\",\"workspace\"]": "Im9uZSI=",
+    "[\"session\",\"mac-one/c\",\"position\"]": "Iloi",
+    "[\"session\",\"mac-one/a\",\"folder\"]": "Imdyb3VwIg==",
+    "[\"session\",\"mac-one/c\",\"status\"]": "ImRvaW5nIg==",
+    "[\"workspace\",\"one\",\"cwd\",\"machine-cwd\"]": "Ii9uZXci"
+  }
+}

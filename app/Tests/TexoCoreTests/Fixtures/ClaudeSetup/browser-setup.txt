@@ -1,0 +1,7 @@
+Claude wants to use your browser
+
+  This task could use your Chrome browser. The Claude in Chrome extension lets Claude navigate sites, click buttons, and fill forms in your existing session.
+
+    Install extension  Opens the install page in Chrome
+  ❯ Not now            Continue without browser tools
+    Don't ask again    Revisit anytime with /chrome

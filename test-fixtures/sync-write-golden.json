@@ -1,0 +1,31 @@
+{
+  "canonical": {
+    "form": "form-record\n\nhttps\nexample.com\n443\ndemo",
+    "formHttpDefault": "form-record\n\nhttp\na.example\n80\nu",
+    "formOther": "form-record\n8b4f2a1c-0000-0000-0000-000000000000\nhttp\nintranet.example\n8080\nAdmin",
+    "profile": "profile-record\n8b4f2a1c-0000-0000-0000-000000000000",
+    "remote": "remote-record\ncore"
+  },
+  "container": "{\"cipher\":\"AES-256-GCM\",\"entries\":[{\"box\":\"fRTaro4Rgb3vArwxdOJK7V6gL8gJPnGdGTv7sU/67y+X99aLBAJSWkzrvA0Pptjy+x6qX2dQqcI4J7qykBEWZAJOU3Xvk3Aa9iscI5kcwS6IQJwg7SjTB728OmtlqYSd0cuOTiD7RL1RLdGHXKYuKwFBH4cxvC2Pt5iJCEYCeDEEXi151EOYNCWjOhV43iIJUohEx1ZXVtYw6HZzwmJ1xwYjTyL6xme4Q41FaW0aByk5KfSVSLcUNDDq8d0rW2ZLD9H8/WSUxV8uzBNFg6IrD8KH3enepq8CJ4sLIcBtBa5H4FxKpJrsci21Ew==\",\"id\":\"nTQ2myg53KxAL6g4+4YVoBGifpgXOMSHqyz4pUQgzP0=\"}],\"kdf\":\"HKDF-SHA256\",\"version\":1}",
+  "entryIDs": {
+    "form": "nTQ2myg53KxAL6g4+4YVoBGifpgXOMSHqyz4pUQgzP0=",
+    "remote": "9mBs3Ks4R18BHi/aE59oUruk/B0nFyzhohs69F2K2JU="
+  },
+  "form": {
+    "host": "example.com",
+    "password": "hunter2",
+    "port": 443,
+    "previousPassword": "旧的",
+    "profile": "",
+    "scheme": "https",
+    "updatedAt": 1786000000,
+    "user": "demo"
+  },
+  "recovery": {
+    "authHash": "gyGncDTLF6spaIMcP9424kCLGiBX95b4C33JGdOTXN4=",
+    "bytes": "p6enp6enp6enp6enp6enp6enp6enp6enp6enp6enp6c=",
+    "formatted": "MYKT F9X7 MYKT F9X7 MYKT F9X7 MYKT F9X7 MYKT F9X7 MYKT F9X7 MYKG",
+    "kek": "QAe/tRe5HIeW71bz67ame+vOv7pVWrNiffr/FWUDGeE="
+  },
+  "vaultKey": "PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw="
+}

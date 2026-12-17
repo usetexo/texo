@@ -1,0 +1,32 @@
+[package]
+name = "texo-proto"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Protocol types and data models shared across Texo clients, broker, and session hosts"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+rand.workspace = true
+sha2 = "0.10"
+
+time = { version = "0.3", features = ["parsing"] }
+
+[build-dependencies]
+sha2 = "0.10"
+
+[features]
+schedule-store = ["dep:texo-storage", "dep:anyhow"]
+
+[dependencies.texo-storage]
+path = "../texo-storage"
+optional = true
+
+[dependencies.anyhow]
+workspace = true
+optional = true
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"

@@ -1,0 +1,137 @@
+[
+  {
+    "name": "screenshot",
+    "text": "::browser-complete{title=\"Opened symbol management editor\"}",
+    "title": "Opened symbol management editor"
+  },
+  {
+    "name": "surrounding-newlines",
+    "text": "\n::browser-complete{title=\"Opened symbol management editor\"}\n",
+    "title": "Opened symbol management editor"
+  },
+  {
+    "name": "leading-unicode-whitespace",
+    "text": " 　::browser-complete{title=\"Opened symbol management editor\"} ",
+    "title": "Opened symbol management editor"
+  },
+  {
+    "name": "chinese-title",
+    "text": "::browser-complete{title=\"打开了符号管理编辑器\"}",
+    "title": "打开了符号管理编辑器"
+  },
+  {
+    "name": "escaped-quote-and-brace",
+    "text": "::browser-complete{title=\"Clicked \\\"Save}\\\" button\"}",
+    "title": "Clicked \"Save}\" button"
+  },
+  {
+    "name": "title-whitespace-collapsed",
+    "text": "::browser-complete{title=\"  Opened\\n  editor  \"}",
+    "title": "Opened editor"
+  },
+  {
+    "name": "extra-attribute-kept-forward-compatible",
+    "text": "::browser-complete{title=\"Opened editor\" url=\"https://example.com\"}",
+    "title": "Opened editor"
+  },
+  {
+    "name": "empty-title",
+    "text": "::browser-complete{title=\"\"}",
+    "title": null
+  },
+  {
+    "name": "blank-title",
+    "text": "::browser-complete{title=\"   \"}",
+    "title": null
+  },
+  {
+    "name": "missing-title",
+    "text": "::browser-complete{}",
+    "title": null
+  },
+  {
+    "name": "other-attribute-only",
+    "text": "::browser-complete{url=\"https://example.com\"}",
+    "title": null
+  },
+  {
+    "name": "unquoted-title",
+    "text": "::browser-complete{title=Opened}",
+    "title": null
+  },
+  {
+    "name": "unterminated-quote",
+    "text": "::browser-complete{title=\"Opened}",
+    "title": null
+  },
+  {
+    "name": "missing-closing-brace",
+    "text": "::browser-complete{title=\"Opened\"",
+    "title": null
+  },
+  {
+    "name": "duplicate-title",
+    "text": "::browser-complete{title=\"a\" title=\"b\"}",
+    "title": null
+  },
+  {
+    "name": "single-colon",
+    "text": ":browser-complete{title=\"Opened\"}",
+    "title": null
+  },
+  {
+    "name": "other-directive",
+    "text": "::browser-start{title=\"Opened\"}",
+    "title": null
+  },
+  {
+    "name": "file-citation",
+    "text": ":codex-file-citation{path=\"/tmp/a.pdf\"}",
+    "title": null
+  },
+  {
+    "name": "quoted-in-prose",
+    "text": "屏幕上显示 ::browser-complete{title=\"Opened symbol management editor\"} 这一行",
+    "title": null
+  },
+  {
+    "name": "prose-after-directive",
+    "text": "::browser-complete{title=\"Opened\"}\n然后我继续检查。",
+    "title": null
+  },
+  {
+    "name": "prose-before-directive",
+    "text": "我打开了编辑器。\n::browser-complete{title=\"Opened\"}",
+    "title": null
+  },
+  {
+    "name": "inline-code",
+    "text": "`::browser-complete{title=\"Opened symbol management editor\"}`",
+    "title": null
+  },
+  {
+    "name": "fenced-code",
+    "text": "```\n::browser-complete{title=\"Opened symbol management editor\"}\n```",
+    "title": null
+  },
+  {
+    "name": "blockquote",
+    "text": "> ::browser-complete{title=\"Opened symbol management editor\"}",
+    "title": null
+  },
+  {
+    "name": "two-directives",
+    "text": "::browser-complete{title=\"a\"}\n::browser-complete{title=\"b\"}",
+    "title": null
+  },
+  {
+    "name": "plain-text",
+    "text": "Opened symbol management editor",
+    "title": null
+  },
+  {
+    "name": "empty",
+    "text": "",
+    "title": null
+  }
+]
