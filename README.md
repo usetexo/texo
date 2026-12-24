@@ -2,9 +2,29 @@
 
 **A native macOS workstation for local AI agents.** Close the Mac app halfway through a terminal job. Open it again and attach to the same shell. Its PTY belongs to a detached Rust session host (`texo-session`) managed by a local Rust Core (`texo-broker`). The Mac app renders terminals with native `libghostty` + Metal, embeds Chromium tabs via Magnetite CEF `156.0.31-25`, and requires no tmux.
 
+[Website](https://usetexo.com) · [3-Min Quickstart & Comparisons](https://usetexo.com/docs) · [Download v0.1.0](https://github.com/usetexo/texo/releases/latest) · [Discussions](https://github.com/usetexo/texo/discussions)
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://usetexo.com/screenshots/main-en-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://usetexo.com/screenshots/main-en-light.png">
+    <img alt="Texo on macOS: project sidebar with live statuses, agent conversation, and session inspector" src="https://usetexo.com/screenshots/main-en-dark.png" width="100%">
+  </picture>
+</p>
+
 A local workspace holds interactive terminals, Claude Code / Codex / OpenCode / Antigravity / MiniMax / Kimi / Grok / `texo-agent` sessions, isolated APFS Copy-on-Write (CoW) or Git worktree sandboxes, native Git diffs, and embedded browser tabs. Expand any parent session to inspect its child sessions, working directories, approvals, and live output.
 
-## Platform Support (v0.1.0)
+## Install (macOS 14.4+)
+
+Install via [Homebrew Cask](https://github.com/usetexo/homebrew-tap) (Apple Silicon & Intel):
+
+```sh
+brew install --cask usetexo/tap/texo
+```
+
+> On Homebrew 7+, run `brew tap usetexo/tap && brew trust usetexo/tap` first if prompted for third-party tap trust.
+
+Or download a signed, Apple-notarized DMG directly from [GitHub Releases](https://github.com/usetexo/texo/releases/latest):
 
 | Target | Status | Distribution |
 | --- | --- | --- |
@@ -12,7 +32,7 @@ A local workspace holds interactive terminals, Claude Code / Codex / OpenCode / 
 | macOS 14.4+ · Intel (`x86_64`) | v0.1.0 | `Texo-v0.1.0-x86_64.dmg` |
 | Linux | Planned | Outside the v0.1.0 release |
 
-Both Mac builds ship together after each passes signing, Apple notarization, and release checks. Use **About This Mac** to check your chip, then download the matching DMG and verify it against `SHA256SUMS` on the same release.
+Both Mac builds ship together after each passes signing, Apple notarization, and release checks. Use **About This Mac** to check your chip, then verify downloads against `SHA256SUMS` on the same release. See the [3-Minute Quickstart & Tool Comparisons](https://usetexo.com/docs) to get started.
 
 ## Roadmap
 
@@ -43,6 +63,14 @@ Open the new shell from the sidebar. Run `echo "$$"` and `export TEXO_MARK=still
 | **Local Agent Supervision Tree** | Parent sessions spawn inspectable local child sessions across providers (`Claude Code`, `Codex`, `OpenCode`, `Antigravity`, `MiniMax`, `Kimi`, `Grok`, and built-in `texo-agent`). Inspect, approve, take over, or fork any child directly. |
 | **Scheduled sessions** | Reusable local Loops wake the same session on a schedule and skip busy turns. |
 | **Multi-profile Embedded Browser** | Chromium browser tabs (Magnetite CEF 156.0.31-25) with isolated cookie profiles, WebPeek link cards, and local-only storage. |
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://usetexo.com/screenshots/main-split-en-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://usetexo.com/screenshots/main-split-en-light.png">
+    <img alt="Texo side-by-side split view comparing parallel agent sessions and native file diffs" src="https://usetexo.com/screenshots/main-split-en-dark.png" width="100%">
+  </picture>
+</p>
 
 ```text
  macOS Native App (AppKit / SwiftUI + Metal libghostty + CEF)     texo CLI
@@ -98,4 +126,4 @@ Client-side cryptographic primitives (`crates/texo-crypto`, Apache-2.0) are open
 
 Reviewers can start with Argon2id/HKDF key derivation in `crates/texo-crypto/src/lib.rs`, PTY attach ordering in `crates/texo-session/src/host.rs`, or CoW workspace isolation in `crates/texo-proto/src/cleanup.rs`.
 
-[Texo website](https://usetexo.com) · [Contact maintainers](mailto:support@usetexo.com) · [Architecture](ARCHITECTURE.md)
+[Texo website](https://usetexo.com) · [3-Min Quickstart & FAQ](https://usetexo.com/docs) · [Discussions](https://github.com/usetexo/texo/discussions) · [Homebrew Tap](https://github.com/usetexo/homebrew-tap) · [Architecture](ARCHITECTURE.md) · [Contact maintainers](mailto:support@usetexo.com)
